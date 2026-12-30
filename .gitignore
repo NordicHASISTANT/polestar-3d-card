@@ -1,0 +1,7 @@
+.DS_Store
+.env*
+*.zip
+*.blend*
+*.glb
+!card/demo.glb
+*.yaml
