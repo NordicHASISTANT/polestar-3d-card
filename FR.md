@@ -4,6 +4,14 @@ Version communautaire fournie telle quelle, sans assistance ni mises à jour pro
 
 Le véhicule simplifié inclus sert à la démonstration. Le modèle commercial de la vidéo personnelle est exclu.
 
+## Personnaliser la carte avec une IA
+
+Copiez le [prompt français](PROMPT-IA-FR.md) ou le [prompt anglais](AI-ASSISTANT-PROMPT.md) dans votre assistant. Commencez avec la démo gratuite. Conservez vos identifiants et vos renseignements personnels hors de la conversation.
+
+[FAQ](FAQ.md#fr) · [Préparation 3D](MODEL-PREPARATION.md#fr) · [Modèle commercial facultatif de la vidéo](https://3dexport.com/3d-model-polestar-2-2024-686243)
+
+Le modèle acheté demande une conversion et un réglage des boutons. Aucune assistance individuelle n’est fournie.
+
 ## Installation manuelle
 
 1. Décompressez le ZIP et copiez le contenu de `card/` dans `/config/www/polestar-3d/`. Si vous venez de créer www, redémarrez Home Assistant.

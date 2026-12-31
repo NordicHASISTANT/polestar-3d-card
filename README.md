@@ -8,6 +8,14 @@
 
 Rotate a vehicle, inspect range, battery and charging power, and optionally request door locking, unlocking, trunk release and preconditioning. The simplified EV is original. The commercial Polestar mesh seen in the author's personal dashboard is excluded. This independent project is unaffiliated with Polestar or Home Assistant.
 
+## Customize your dashboard with AI
+
+**Built with AI. Shared for everyone.** Copy the [English prompt](AI-ASSISTANT-PROMPT.md) or [prompt français](PROMPT-IA-FR.md) into your preferred assistant. Start with the free demo and work one step at a time. Keep credentials and personal details private.
+
+[FAQ](FAQ.md) · [Model preparation](MODEL-PREPARATION.md) · [Optional commercial model from the video](https://3dexport.com/3d-model-polestar-2-2024-686243)
+
+The purchased model requires conversion and calibration. No individual support is provided.
+
 ## Installation
 
 1. Download the repository ZIP and extract it. Copy the **contents** of `card/` to `/config/www/polestar-3d/`. Keep all filenames and notices together. If you just created www, restart Home Assistant.
